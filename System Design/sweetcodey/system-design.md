@@ -88,7 +88,7 @@
 * 01 Introduction
   * 1 video · 12 min
   * * ▷ Framework for System Design Interviews 12:14
-02 Design Instagram Newsfeed
+* 02 Design Instagram Newsfeed
   * 25 videos · 1 article · 54 min
   * Design Instagram Newsfeed Article
   * ▷ Functional Requirements 1:12
@@ -313,504 +313,492 @@
   Deep Dive Insights - Handling Race Condition
   3:13
 * 06 Design Whatsapp
-22 videos · 1 article · 58 min
-+
-▤
-Design Whatsapp
-Article
-▷
-Deciding Requirements - Functional Requirements
-1:29
-▷
-Deciding Requirements - Non-Functional Requirements
-0:57
-▷
-Capacity Estimation - DAU / MAU
-0:41
-▷
-Capacity Estimation - Throughput
-3:01
-▷
-Capacity Estimation - Storage
-1:34
-▷
-Capacity Estimation - Memory
-0:42
-▷
-Capacity Estimation - Network Bandwidth
-1:05
-▷
-API Design - 1:1 Messaging
-4:43
-▷
-API Design - Message Status
-1:33
-▷
-API Design - Online Status
-2:53
-▷
-API Design - Group Messages
-1:53
-▷
-High Level Design - How is Websocket Connection established?
-4:50
-▷
-High Level Design - 1:1 Messaging
-1:47
-▷
-High Level Design - 1:1 Messaging - Offline Client
-3:27
-▷
-High Level Design - 1:1 Messaging - Final Design
-1:35
-▷
-High Level Design - 1:1 Messaging (Image, Video, Document)
-4:05
-▷
-High Level Design - Message Status
-5:31
-▷
-High Level Design - Online Status
-2:46
-▷
-High Level Design - Group Messages
-3:05
-▷
-Deep Dive Insights - Database Selection
-3:40
-▷
-Deep Dive Insights - Data Modeling
-4:16
-▷
-Deep Dive Insights - End to End Encryption
-2:11
-07
-Design Search System
-17 videos · 1 article · 57 min
-+
-▤
-Design Search System
-Article
-▷
-Deciding Requirements - Functional Requirements
-2:44
-▷
-Deciding Requirements - Non-Functional Requirements
-4:46
-▷
-Capacity Estimation - DAU / MAU
-2:11
-▷
-Capacity Estimation - Throughput
-2:26
-▷
-Capacity Estimation - Storage
-2:43
-▷
-Capacity Estimation - Memory
-2:19
-▷
-Capacity Estimation - Network Bandwidth
-3:39
-▷
-API Design - Search
-3:03
-▷
-High Level Design - Search (Suboptimal)
-2:48
-▷
-High Level Design - Search (Indexing)
-2:50
-▷
-High Level Design - How to Support Fuzzy Search?
-3:21
-▷
-High Level Design - Search (Ranking)
-4:18
-▷
-High Level Design - Search (Final Design)
-4:14
-▷
-Deep Dive Insights - Database Selection
-5:42
-▷
-Deep Dive Insights - Data Modeling
-3:32
-▷
-Deep Dive Insights - Query Correction Service
-5:01
-▷
-Deep Dive Insights - Elastic Search
-1:52
-08
-Design Airbnb
-20 videos · 1 article · 58 min
-+
-▤
-Design Airbnb
-Article
-▷
-Deciding Requirements - Functional Requirements
-1:42
-▷
-Deciding Requirements - Non-Functional Requirements
-1:09
-▷
-Capacity Estimation - DAU / MAU
-0:52
-▷
-Capacity Estimation - Throughput
-2:22
-▷
-Capacity Estimation - Storage
-2:07
-▷
-Capacity Estimation - Memory
-0:33
-▷
-Capacity Estimation - Network Bandwidth
-3:39
-▷
-API Design - Add Property (Property Owner)
-2:23
-▷
-API Design - View Bookings (Property Owner)
-2:33
-▷
-API Design: Search Properties (Guest)
-2:18
-▷
-API Design - View Property (Guest)
-1:48
-▷
-API Design - Book Property (Guest)
-6:19
-▷
-High Level Design - Add / Update Property (Property Owner)
-4:57
-▷
-High Level Design - Search Properties (Guest)
-4:57
-▷
-High Level Design - View Property (Guest)
-1:40
-▷
-High level Design - Book Property
-3:45
-▷
-High Level Design - View Bookings
-0:55
-▷
-Deep Dive Insights - Database Selection
-3:53
-▷
-Deep Dive Insights - Data Modeling
-3:11
-▷
-Deep Dive Insights - Handling Concurrent Bookings
-6:36
-09
-Design Notification System
-20 videos · 69 min
-+
-▷
-Introduction - What is a Notification System?
-1:35
-▷
-Introduction - Why do we need a Notification System?
-2:08
-▷
-Deciding Requirements - Functional Requirements
-3:33
-▷
-Deciding Requirements - Non-Functional Requirements
-5:35
-▷
-Capacity Estimation - DAU / MAU
-2:24
-▷
-Capacity Estimation - Throughput
-3:31
-▷
-Capacity Estimation - Storage
-3:30
-▷
-Capacity Estimation - Memory
-0:41
-▷
-Capacity Estimation - Network/Bandwidth
-1:59
-▷
-API Design - Send Notification
-3:29
-▷
-High Level Design - Basic High Level Flow
-10:20
-▷
-High Level Design - Problems with Basic High Level Design
-4:12
-▷
-High Level Design - Validation and Prioritization
-1:54
-▷
-High Level Design - Rate Limiting Notifications
-1:15
-▷
-High Level Design-Adjusting to User Preferences
-2:55
-▷
-High Level Design- Handling different types of Notifications
-4:31
-▷
-High Level Design Reorganizing services
-4:06
-▷
-High Level Design- Decoupling
-5:39
-▷
-Deep Dive Insights: Database Selection
-3:14
-▷
-Deep Dive Insights-Database Modeling
-2:56
-10
-Design Distributed logging
-11 videos · 39 min
-+
-▷
-Introduction
-3:47
-▷
-Deciding Requirements - Functional Requirements
-3:42
-▷
-Deciding Requirements - Non Functional Requirements
-3:36
-▷
-High Level Design -Client Request and Correlation ID
-1:15
-▷
-High Level Design -Collecting Logs on each Service
-2:08
-▷
-High Level Design - Kafka for buffering
-2:19
-▷
-High Level Design - Processing with Flink
-4:14
-▷
-High Level Design - Storage Backends
-5:21
-▷
-High Level Design - Query and Dashboards
-3:47
-▷
-Deep Dive Insights- Protobuf and Aro Serialization
-3:59
-▷
-Deep Dive Insights- Flink
-4:51
-11
-Design OTP Service
-1 video · 42 min
-+
-▷
-OTP Service System Design
-42:00
-12
-Appendix - The Ultimate System Design Template
-11 videos · 1 article · 18 min
-+
-▤
-The System Design Template
-Article
-▷
-Client & Server
-1:40
-▷
-Database
-2:47
-▷
-Vertical vs Horizontal Scaling
-1:57
-▷
-Load Balancer
-1:42
-▷
-Database Sharding
-1:14
-▷
-Database Replication
-0:59
-▷
-Cache
-1:45
-▷
-Content Delivery Network (CDN)
-1:49
-▷
-Monolith & Microservice
-1:31
-▷
-Message Queue
-1:38
-▷
-API Gateway
-0:59
-13
-Appendix - Design Goals Buzzwords
-5 videos · 1 article · 7 min
-+
-▤
-Prerequisites - Design Goals
-Article
-▷
-Introduction
-0:27
-▷
-Scalability
-1:22
-▷
-Availability
-0:59
-▷
-Consistency - Strong / Eventual
-2:38
-▷
-Fault Tolerance / No SPOF
-1:43
-14
-Appendix - Networking Buzzwords
-9 videos · 1 article · 11 min
-+
-▤
-Prerequisites - Networking Buzzwords
-Article
-▷
-IP Address
-1:31
-▷
-DNS - Domain Name Service
-1:30
-▷
-Client & Server
-1:37
-▷
-Protocols - Introduction
-0:34
-▷
-Protocols - TCP
-0:42
-▷
-Protocols - UDP
-1:24
-▷
-Protocols - HTTP
-0:33
-▷
-Protocols - Websocket
-0:51
-▷
-Forward Proxy & Reverse Proxy
-2:05
-15
-Appendix - Communication Buzzwords
-5 videos · 1 article · 8 min
-+
-▤
-Prerequisites - Communication Buzzwords
-Article
-▷
-Introduction
-0:47
-▷
-GraphQL
-1:41
-▷
-gRPC
-1:43
-▷
-Message Queues
-2:18
-▷
-Rest API
-1:04
-16
-Appendix - Database & Storage Buzzwords
-7 videos · 1 article · 13 min
-+
-▤
-Prerequisites - Database & Storage Buzzwords
-Article
-▷
-Introduction
-0:35
-▷
-Relational Database / SQL Database
-1:28
-▷
-Non-Relational Database / NoSQL
-3:03
-▷
-SQL vs NoSQL
-3:02
-▷
-Object Storage
-0:57
-▷
-Cache
-2:18
-▷
-CDN - Content Delivery Network
-1:35
-17
-Appendix - Caching Deep Dives
-4 videos · 1 article · 17 min
-+
-▤
-Prerequisites - Caching Deep Dive
-Article
-▷
-Read Caching Strategies
-3:17
-▷
-Write Caching Strategies
-2:19
-▷
-Read Cache Strategies - Pros and Cons
-4:23
-▷
-Write Cache Strategies - Pros and Cons
-6:32
-18
-Appendix - Extra Buzzwords
-2 videos · 1 article · 8 min
-+
-▤
-Prerequisites - Extra Buzzwords
-Article
-▷
-Cloud Computing
-4:20
-▷
-Logging & Monitoring
-3:28
-19
-Common FAQs
-5 videos · 55 min
-+
-▷
-Database Indexing
-11:28
-▷
-Why should you do capacity estimation?
-4:34
-▷
-Apache Kafka Event Streaming
-7:23
-▷
-Beginners guide to Graph QL
-15:56
-▷
-Consistent Hashing
-15:20
+  22 videos · 1 article · 58 min
+  +
+  ▤
+  Design Whatsapp
+  Article
+  ▷
+  Deciding Requirements - Functional Requirements
+  1:29
+  ▷
+  Deciding Requirements - Non-Functional Requirements
+  0:57
+  ▷
+  Capacity Estimation - DAU / MAU
+  0:41
+  ▷
+  Capacity Estimation - Throughput
+  3:01
+  ▷
+  Capacity Estimation - Storage
+  1:34
+  ▷
+  Capacity Estimation - Memory
+  0:42
+  ▷
+  Capacity Estimation - Network Bandwidth
+  1:05
+  ▷
+  API Design - 1:1 Messaging
+  4:43
+  ▷
+  API Design - Message Status
+  1:33
+  ▷
+  API Design - Online Status
+  2:53
+  ▷
+  API Design - Group Messages
+  1:53
+  ▷
+  High Level Design - How is Websocket Connection established?
+  4:50
+  ▷
+  High Level Design - 1:1 Messaging
+  1:47
+  ▷
+  High Level Design - 1:1 Messaging - Offline Client
+  3:27
+  ▷
+  High Level Design - 1:1 Messaging - Final Design
+  1:35
+  ▷
+  High Level Design - 1:1 Messaging (Image, Video, Document)
+  4:05
+  ▷
+  High Level Design - Message Status
+  5:31
+  ▷
+  High Level Design - Online Status
+  2:46
+  ▷
+  High Level Design - Group Messages
+  3:05
+  ▷
+  Deep Dive Insights - Database Selection
+  3:40
+  ▷
+  Deep Dive Insights - Data Modeling
+  4:16
+  ▷
+  Deep Dive Insights - End to End Encryption
+  2:11
+* 07 Design Search System
+  17 videos · 1 article · 57 min
+  +
+  ▤
+  Design Search System
+  Article
+  ▷
+  Deciding Requirements - Functional Requirements
+  2:44
+  ▷
+  Deciding Requirements - Non-Functional Requirements
+  4:46
+  ▷
+  Capacity Estimation - DAU / MAU
+  2:11
+  ▷
+  Capacity Estimation - Throughput
+  2:26
+  ▷
+  Capacity Estimation - Storage
+  2:43
+  ▷
+  Capacity Estimation - Memory
+  2:19
+  ▷
+  Capacity Estimation - Network Bandwidth
+  3:39
+  ▷
+  API Design - Search
+  3:03
+  ▷
+  High Level Design - Search (Suboptimal)
+  2:48
+  ▷
+  High Level Design - Search (Indexing)
+  2:50
+  ▷
+  High Level Design - How to Support Fuzzy Search?
+  3:21
+  ▷
+  High Level Design - Search (Ranking)
+  4:18
+  ▷
+  High Level Design - Search (Final Design)
+  4:14
+  ▷
+  Deep Dive Insights - Database Selection
+  5:42
+  ▷
+  Deep Dive Insights - Data Modeling
+  3:32
+  ▷
+  Deep Dive Insights - Query Correction Service
+  5:01
+  ▷
+  Deep Dive Insights - Elastic Search
+  1:52
+* 08   Design Airbnb
+  20 videos · 1 article · 58 min
+  +
+  ▤
+  Design Airbnb
+  Article
+  ▷
+  Deciding Requirements - Functional Requirements
+  1:42
+  ▷
+  Deciding Requirements - Non-Functional Requirements
+  1:09
+  ▷
+  Capacity Estimation - DAU / MAU
+  0:52
+  ▷
+  Capacity Estimation - Throughput
+  2:22
+  ▷
+  Capacity Estimation - Storage
+  2:07
+  ▷
+  Capacity Estimation - Memory
+  0:33
+  ▷
+  Capacity Estimation - Network Bandwidth
+  3:39
+  ▷
+  API Design - Add Property (Property Owner)
+  2:23
+  ▷
+  API Design - View Bookings (Property Owner)
+  2:33
+  ▷
+  API Design: Search Properties (Guest)
+  2:18
+  ▷
+  API Design - View Property (Guest)
+  1:48
+  ▷
+  API Design - Book Property (Guest)
+  6:19
+  ▷
+  High Level Design - Add / Update Property (Property Owner)
+  4:57
+  ▷
+  High Level Design - Search Properties (Guest)
+  4:57
+  ▷
+  High Level Design - View Property (Guest)
+  1:40
+  ▷
+  High level Design - Book Property
+  3:45
+  ▷
+  High Level Design - View Bookings
+  0:55
+  ▷
+  Deep Dive Insights - Database Selection
+  3:53
+  ▷
+  Deep Dive Insights - Data Modeling
+  3:11
+  ▷
+  Deep Dive Insights - Handling Concurrent Bookings
+  6:36
+* 09 Design Notification System
+  20 videos · 69 min
+  +
+  ▷
+  Introduction - What is a Notification System?
+  1:35
+  ▷
+  Introduction - Why do we need a Notification System?
+  2:08
+  ▷
+  Deciding Requirements - Functional Requirements
+  3:33
+  ▷
+  Deciding Requirements - Non-Functional Requirements
+  5:35
+  ▷
+  Capacity Estimation - DAU / MAU
+  2:24
+  ▷
+  Capacity Estimation - Throughput
+  3:31
+  ▷
+  Capacity Estimation - Storage
+  3:30
+  ▷
+  Capacity Estimation - Memory
+  0:41
+  ▷
+  Capacity Estimation - Network/Bandwidth
+  1:59
+  ▷
+  API Design - Send Notification
+  3:29
+  ▷
+  High Level Design - Basic High Level Flow
+  10:20
+  ▷
+  High Level Design - Problems with Basic High Level Design
+  4:12
+  ▷
+  High Level Design - Validation and Prioritization
+  1:54
+  ▷
+  High Level Design - Rate Limiting Notifications
+  1:15
+  ▷
+  High Level Design-Adjusting to User Preferences
+  2:55
+  ▷
+  High Level Design- Handling different types of Notifications
+  4:31
+  ▷
+  High Level Design Reorganizing services
+  4:06
+  ▷
+  High Level Design- Decoupling
+  5:39
+  ▷
+  Deep Dive Insights: Database Selection
+  3:14
+  ▷
+  Deep Dive Insights-Database Modeling
+  2:56
+* 10 Design Distributed logging
+  11 videos · 39 min
+  +
+  ▷
+  Introduction
+  3:47
+  ▷
+  Deciding Requirements - Functional Requirements
+  3:42
+  ▷
+  Deciding Requirements - Non Functional Requirements
+  3:36
+  ▷
+  High Level Design -Client Request and Correlation ID
+  1:15
+  ▷
+  High Level Design -Collecting Logs on each Service
+  2:08
+  ▷
+  High Level Design - Kafka for buffering
+  2:19
+  ▷
+  High Level Design - Processing with Flink
+  4:14
+  ▷
+  High Level Design - Storage Backends
+  5:21
+  ▷
+  High Level Design - Query and Dashboards
+  3:47
+  ▷
+  Deep Dive Insights- Protobuf and Aro Serialization
+  3:59
+  ▷
+  Deep Dive Insights- Flink
+  4:51
+* 11 Design OTP Service
+  1 video · 42 min
+  +
+  ▷
+  OTP Service System Design
+  42:00
+* 12 Appendix - The Ultimate System Design Template
+  11 videos · 1 article · 18 min
+  +
+  ▤
+  The System Design Template
+  Article
+  ▷
+  Client & Server
+  1:40
+  ▷
+  Database
+  2:47
+  ▷
+  Vertical vs Horizontal Scaling
+  1:57
+  ▷
+  Load Balancer
+  1:42
+  ▷
+  Database Sharding
+  1:14
+  ▷
+  Database Replication
+  0:59
+  ▷
+  Cache
+  1:45
+  ▷
+  Content Delivery Network (CDN)
+  1:49
+  ▷
+  Monolith & Microservice
+  1:31
+  ▷
+  Message Queue
+  1:38
+  ▷
+  API Gateway
+  0:59
+* 13 Appendix - Design Goals Buzzwords
+  5 videos · 1 article · 7 min
+  +
+  ▤
+  Prerequisites - Design Goals
+  Article
+  ▷
+  Introduction
+  0:27
+  ▷
+  Scalability
+  1:22
+  ▷
+  Availability
+  0:59
+  ▷
+  Consistency - Strong / Eventual
+  2:38
+  ▷
+  Fault Tolerance / No SPOF
+  1:43
+* 14 Appendix - Networking Buzzwords
+  9 videos · 1 article · 11 min
+  +
+  ▤
+  Prerequisites - Networking Buzzwords
+  Article
+  ▷
+  IP Address
+  1:31
+  ▷
+  DNS - Domain Name Service
+  1:30
+  ▷
+  Client & Server
+  1:37
+  ▷
+  Protocols - Introduction
+  0:34
+  ▷
+  Protocols - TCP
+  0:42
+  ▷
+  Protocols - UDP
+  1:24
+  ▷
+  Protocols - HTTP
+  0:33
+  ▷
+  Protocols - Websocket
+  0:51
+  ▷
+  Forward Proxy & Reverse Proxy
+  2:05
+* 15 Appendix - Communication Buzzwords
+  5 videos · 1 article · 8 min
+  +
+  ▤
+  Prerequisites - Communication Buzzwords
+  Article
+  ▷
+  Introduction
+  0:47
+  ▷
+  GraphQL
+  1:41
+  ▷
+  gRPC
+  1:43
+  ▷
+  Message Queues
+  2:18
+  ▷
+  Rest API
+  1:04
+* 16 Appendix - Database & Storage Buzzwords
+  7 videos · 1 article · 13 min
+  +
+  ▤
+  Prerequisites - Database & Storage Buzzwords
+  Article
+  ▷
+  Introduction
+  0:35
+  ▷
+  Relational Database / SQL Database
+  1:28
+  ▷
+  Non-Relational Database / NoSQL
+  3:03
+  ▷
+  SQL vs NoSQL
+  3:02
+  ▷
+  Object Storage
+  0:57
+  ▷
+  Cache
+  2:18
+  ▷
+  CDN - Content Delivery Network
+  1:35
+* 17 Appendix - Caching Deep Dives
+  4 videos · 1 article · 17 min
+  +
+  ▤
+  Prerequisites - Caching Deep Dive
+  Article
+  ▷
+  Read Caching Strategies
+  3:17
+  ▷
+  Write Caching Strategies
+  2:19
+  ▷
+  Read Cache Strategies - Pros and Cons
+  4:23
+  ▷
+  Write Cache Strategies - Pros and Cons
+  6:32
+* 18 Appendix - Extra Buzzwords
+  2 videos · 1 article · 8 min
+  +
+  ▤
+  Prerequisites - Extra Buzzwords
+  Article
+  ▷
+  Cloud Computing
+  4:20
+  ▷
+  Logging & Monitoring
+  3:28
+  19
+  Common FAQs
+  5 videos · 55 min
+  +
+  ▷
+  Database Indexing
+  11:28
+  ▷
+  Why should you do capacity estimation?
+  4:34
+  ▷
+  Apache Kafka Event Streaming
+  7:23
+  ▷
+  Beginners guide to Graph QL
+  15:56
+  ▷
+  Consistent Hashing
+  15:20
